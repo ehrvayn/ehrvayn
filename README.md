@@ -3,7 +3,7 @@
 <br>
 
 <div align="center">
-4th-year BS Information Systems student at Naga College Foundation Inc. who loves building full stack web and mobile apps and learns by doing. I use AI tools to work smarter and build faster. Right now I'm looking for an opportunity to apply my skills in a real project.
+I build full-stack web and mobile apps, and I learn by doing. I use AI tools to work smarter and build faster. Right now I'm looking for a chance to apply my skills on a real project and learn how a team builds software.
 </div>
 
 <br>
