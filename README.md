@@ -1,4 +1,4 @@
-<img src="https://res.cloudinary.com/dlvcjwfjm/image/upload/v1793263118/GithubArt.png"/>
+<img src="https://res.cloudinary.com/dlvcjwfjm/image/upload/v1796116808/stack-marquee.svg"/>
 
 <br>
 
